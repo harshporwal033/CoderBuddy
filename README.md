@@ -1,15 +1,15 @@
 # 🛠️ Coder Buddy
 
-**Coder Buddy** is an AI-powered coding assistant built with [LangGraph](https://github.com/langchain-ai/langgraph).  
-It works like a multi-agent development team that can take a natural language request and transform it into a complete, working project — file by file — using real developer workflows.
+**Coder Buddy** is an AI-powered coding assistant built with [LangGraph](https://github.com/langchain-ai/langgraph).
+It works like a multi-agent development team that transforms a natural language request into a complete, functional project — file by file — using real developer workflows.
 
 ---
 
 ## 🏗️ Architecture
 
-- **Planner Agent** – Analyzes your request and generates a detailed project plan.
-- **Architect Agent** – Breaks down the plan into specific engineering tasks with explicit context for each file.
-- **Coder Agent** – Implements each task, writes directly into files, and uses available tools like a real developer.
+* **Planner Agent** – Understands the request and generates a clear project plan.
+* **Architect Agent** – Converts the plan into well-defined engineering tasks with context for each file.
+* **Coder Agent** – Executes tasks, writes code, updates files, and uses available tools like a real developer.
 
 <div style="text-align: center;">
     <img src="resources/coder_buddy_diagram.png" alt="Coder Agent Architecture" width="90%"/>
@@ -18,24 +18,51 @@ It works like a multi-agent development team that can take a natural language re
 ---
 
 ## 🚀 Getting Started
+
 ### Prerequisites
-- Make sure you have uv installed, follow the instructions [here](https://docs.astral.sh/uv/getting-started/installation/) to install it.
-- Ensure that you have created a groq account and have your API key ready. Create an API key [here](https://console.groq.com/keys).
 
-### ⚙️ **Instsllstion and Startup**
-- Create a virtual environment using: `uv venv` and activate it using `source .venv/bin/activate`
-- Install the dependencies using: `uv pip install -r pyproject.toml`
-- Create a `.env` file and add the variables and their respective values mentioned in the `.sample_env` file
-
-Now that we are done with all the set-up & installation steps we can start the application using the following command:
-  ```bash
-    python main.py
-  ```
-
-### 🧪 Example Prompts
-- Create a to-do list application using html, css, and javascript.
-- Create a simple calculator web application.
-- Create a simple blog API in FastAPI with a SQLite database.
+* Install **uv** (installation guide available [here](https://docs.astral.sh/uv/getting-started/installation/)).
+* Create a **Groq** account and generate your API key [here](https://console.groq.com/keys).
 
 ---
-Copyright©️ Codebasics Inc. All rights reserved.
+
+### ⚙️ **Installation and Startup**
+
+* Create a virtual environment using:
+
+  ```bash
+  uv venv
+  ```
+
+  and activate it using:
+
+  ```bash
+  source .venv/bin/activate
+  ```
+
+* Install the dependencies:
+
+  ```bash
+  uv pip install -r pyproject.toml
+  ```
+
+* Create a `.env` file and add the variables shown in `.sample_env`.
+
+Once setup is complete, start the application with:
+
+```bash
+python main.py
+```
+
+---
+
+## 🧪 Example Prompts
+
+* Create a to-do list application using HTML, CSS, and JavaScript.
+* Create a simple calculator web application.
+* Create a blog API in FastAPI with a SQLite database.
+
+---
+
+**Built by Harsh Porwal**
+
